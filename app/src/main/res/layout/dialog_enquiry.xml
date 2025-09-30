@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/_260sdp"
+    android:layout_height="wrap_content">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_260sdp"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:backgroundTint="@color/white"
+        app:cardCornerRadius="@dimen/_15sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+
+        <LinearLayout
+
+            android:layout_width="@dimen/_260sdp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/_10sdp">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/dialog_cross"
+                android:layout_width="@dimen/_14sdp"
+                android:layout_height="@dimen/_14sdp"
+                android:layout_gravity="end"
+                android:layout_marginTop="@dimen/_18sdp"
+                android:layout_marginEnd="@dimen/_15sdp"
+                android:src="@drawable/cross" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvAddEnquiry"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/inter_semibold"
+                android:layout_marginTop="@dimen/_7sdp"
+                android:text="Add your Enquries"
+                android:textColor="@color/heading_color"
+                android:textSize="@dimen/_15ssp" />
+
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/tvEnquiryDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/_80sdp"
+                android:layout_marginVertical="@dimen/_10sdp"
+                android:hint="@string/please_avoid_including_personal_identifiers_or_inappropriate_n_content_in_the_text_box"
+                android:textColor="@color/subheading_color"
+                android:padding="@dimen/_5sdp"
+                android:background="@drawable/dr_edittext"
+                android:textSize="@dimen/_8ssp"
+                android:layout_gravity="center"
+                android:gravity="start"
+
+                />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/dialogSubmitButton"
+                android:layout_width="@dimen/_75sdp"
+                android:layout_height="@dimen/_38sdp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="@dimen/_12sdp"
+                android:background="@drawable/dr_btn_login"
+                android:text="Submit"
+                android:textAllCaps="false"
+                android:fontFamily="@font/inter_semibold"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

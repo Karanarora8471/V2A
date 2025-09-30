@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    >
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@+id/btnSubmit"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:id="@+id/llLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingVertical="@dimen/_22sdp"
+            android:orientation="vertical"
+            >
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivBackArrow"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_marginStart="@dimen/_15sdp"
+
+                android:src="@drawable/arrow_left" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvVerification"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:fontFamily="@font/inter_semibold"
+                android:text="Verification Code"
+
+                android:textColor="@color/heading_color"
+                android:layout_marginStart="@dimen/_15sdp"
+
+                android:textSize="28sp" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvOtpInstruction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="@dimen/_15sdp"
+
+                android:text="@string/text_Code_Sent"
+                android:textColor="@color/subheading_color"
+
+                />
+
+            <com.chaos.view.PinView
+                android:id="@+id/pinview"
+                style="@style/PinWidget.PinView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:itemWidth="@dimen/_60sdp"
+                app:itemHeight="@dimen/_35sdp"
+                android:layout_gravity="center"
+                android:layout_marginTop="15dp"
+                android:cursorVisible="true"
+                android:gravity="center"
+                android:inputType="numberPassword"
+                android:textSize="@dimen/_9sdp"
+                android:autoSizeTextType="uniform"
+                android:itemBackground="@color/white"
+                app:hideLineWhenFilled="false"
+                app:itemCount="4"
+                app:itemRadius="10dp"
+                app:itemSpacing="@dimen/_10sdp"
+                app:lineColor="@color/stroke_color"
+                app:viewType="rectangle" />
+
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvDoNotReceive"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:text="@string/didn_t_receive_code_resend"
+                android:textAlignment="center"
+                android:textColor="@color/subheading_color"
+                android:textSize="14sp"
+
+
+                />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="25dp"
+        android:layout_marginBottom="80dp"
+        android:background="@drawable/button_background_selector"
+        android:gravity="center"
+        android:text="@string/submit"
+        android:enabled="false"
+        android:textAllCaps="false"
+        android:textColor="@color/button_color"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layoutBottomSheet"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dr_rounded_bottom"
+    android:orientation="vertical"
+    android:padding="16dp"
+    >
+
+    <View
+        android:id="@+id/homeIndicator"
+        android:layout_width="@dimen/_110sdp"
+        android:layout_height="@dimen/_5sdp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_home_indicator"
+
+         />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvSelectCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:text="Select Category"
+        android:textSize="@dimen/_12ssp"
+        android:textColor="@color/subheading_color"
+        />
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_38sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        >
+
+        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/edtProductCategory"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingStart="@dimen/_10sdp"
+            android:paddingEnd="@dimen/_40sdp"
+            android:hint="Select Category"
+            android:inputType="none"
+            android:background="@drawable/dr_edittext_bg"
+            android:textColorHint="@color/heading_color"
+            android:textSize="@dimen/_12ssp"
+            android:textColor="@color/heading_color" />
+
+        <ImageView
+            android:id="@+id/imgDropdownIcon"
+            android:layout_width="15dp"
+            android:layout_height="15dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:src="@drawable/dropdown_icon"
+            android:rotation="0"
+            android:contentDescription="Dropdown Icon" />
+    </RelativeLayout>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvSetRadius"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:text="Set Radius"
+        android:textSize="@dimen/_12ssp"
+        android:textColor="@color/subheading_color"
+        />
+    <androidx.appcompat.widget.AppCompatSeekBar
+        android:id="@+id/seekbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:max="100"
+        android:maxWidth="@dimen/_10sdp"
+        android:maxHeight="@dimen/_4sdp"
+        android:progress="15"
+        android:progressDrawable="@drawable/seekbar_progress_style"
+        android:secondaryProgressTint="@color/seekbar_color"
+        android:thumb="@drawable/seekbarthumb" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tv_trickle_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/_10"
+        android:textAlignment="center"
+        android:textColor="@color/heading_color"
+        android:textSize="@dimen/_12ssp"
+        />
+
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingVertical="@dimen/_5sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:orientation="horizontal">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnReset"
+            android:layout_width="@dimen/_125sdp"
+            android:layout_height="@dimen/_36sdp"
+            android:background="@drawable/dr_btn_nocolor_login"
+            android:backgroundTint="@color/default_button_color"
+            android:text="Reset"
+            android:textColor="@color/button_color"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnApply"
+            android:layout_width="@dimen/_125sdp"
+            android:layout_height="@dimen/_36sdp"
+            android:background="@drawable/dr_btn_login"
+            android:text="Apply"
+            android:textColor="@color/white"
+            android:layout_marginStart="@dimen/_12sdp"
+
+            />
+    </LinearLayout>
+
+
+
+
+
+</LinearLayout>

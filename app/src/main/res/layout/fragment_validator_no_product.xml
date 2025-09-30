@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".view.validatorFragment.ValidatorNoProductFragment">
+
+    <LinearLayout
+        android:id="@+id/llHelpLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/_15sdp">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvProductChosen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Once a product is chosen"
+            android:textAlignment="center"
+            android:layout_marginTop="@dimen/_15sdp"
+            android:textStyle="bold"
+            android:textColor="@color/heading_color"
+            android:textSize="@dimen/_20ssp"
+            />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvValidationProcess"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You’ll begin the validation
+process."
+            android:padding="@dimen/_6sdp"
+            android:background="@drawable/dr_transaction_color"
+            android:textAlignment="center"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:textStyle="bold"
+            android:textColor="@color/green"
+            android:textSize="@dimen/_20ssp"
+            />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/ivBankImage"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_180sdp"
+            android:layout_marginTop="@dimen/_25sdp"
+            android:src="@drawable/no_product_validator_icon"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnBackToHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:paddingHorizontal="@dimen/_18sdp"
+            android:paddingVertical="@dimen/_10sdp"
+            android:background="@drawable/dr_seller_know_bg"
+            android:fontFamily="@font/inter_medium"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:text="Back to Home"
+            android:textAllCaps="false"
+            android:textColor="@color/heading_color" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">V2ADemo</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="let_s_get_started">Let’s Get Started</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="enter_your_phone_number">Enter Your Phone Number</string>
+    <string name="login">Login</string>
+    <string name="don_t_have_an_account_sign_up">Don’t have an account? Sign up</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="enter_full_name">Enter full name...</string>
+    <string name="enter_your_location">Enter your location...</string>
+    <string name="by_proceeding_i_agree_to_the_terms_conditions_n_and_privacy_policy">By proceeding, I agree to the Terms Conditions\n and Privacy Policy.</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="enter_email_id">Enter email id...</string>
+    <string name="location">Location</string>
+    <string name="email_id_optional">Email ID (Optional)</string>
+    <string name="full_name">Full Name</string>
+    <string name="join_a_trusted_marketplace">Join a Trusted Marketplace</string>
+    <string name="sign_up1">Sign Up</string>
+    <string name="didn_t_receive_code_resend">Didn’t receive code? Resend</string>
+    <string name="submit">Submit</string>
+    <string name="no_validators_found_in_your_n_contacts_kindly_contact_the_n_admin_for_verification">No validators found in your \n contacts. Kindly contact the \n admin for verification.</string>
+    <string name="buy_sell_n_validate_products"><![CDATA[BUY, SELL & \n VALIDATE PRODUCTS]]></string>
+    <string name="submito">Submit</string>
+    <string name="add_product">Add Product</string>
+    <string name="upload_and_list_your_product_for_buyers_to_explore">Upload and list your product for buyers to explore.</string>
+    <string name="bidding_duration_days">Bidding Duration Days</string>
+    <string name="_10">10</string>
+    <string name="locationo">Location</string>
+    <string name="product_images">Product Images</string>
+    <string name="please_avoid_including_personal_identifiers_or_inappropriate_n_content_in_the_text_box">Please avoid including personal identifiers or inappropriate \n content in the text box....</string>
+    <string name="i_am_looking_for_a_smartphone_with_a_fast_and_efficient_processor_for_smooth_performance_and_at_least_specify_gb_of_ram_to_handle_multitasking_seamlessly_a_long_lasting_battery_with_fast_charging_support_is_essential_for_uninterrupted_usage">I am looking for a smartphone with a fast and efficient processor for smooth performance and at least [Specify GB] of RAM to handle multitasking seamlessly. A long-lasting battery with fast charging support is essential for uninterrupted usage.</string>
+    <string name="text_purchased_value">Purchased on : %s </string>
+    <string name="text_Status">Status: %s </string>
+    <string name="text_ReferId">Refer Id: %s </string>
+    <string name="text_UserName">Welcome, %s !!! </string>
+    <string name="text_Price"> ₹ %s  </string>
+    <string name="text_Otp"> OTP: %s  </string>
+    <string name="App_Version"> APP VERSION: %s </string>
+    <string name="text_Code_Sent"> Enter the 4-digit code sent to  %s </string>
+    <string name="underlined_text"><u>see more</u></string>
+    <string name="text_view_bid_count"><u>View Bids: %d</u></string>
+    <string name="text_view_all_bid"><u>View All Bids</u></string>
+    <string name="text_validation_approve">You have <b>24 hours</b> to validate the \n product.</string>
+    <string name="text_km">%s Kms</string>
+
+</resources>

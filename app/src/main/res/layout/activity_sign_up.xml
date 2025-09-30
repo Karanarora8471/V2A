@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/_15sdp"
+
+        android:layout_height="match_parent">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/ivBack"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:src="@drawable/arrow_left" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvSignup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sign_up1"
+            android:layout_marginTop="18dp"
+            android:fontFamily="@font/inter_semibold"
+            android:textColor="@color/heading_color"
+            android:textSize="28sp"
+            />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvJoin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="@string/join_a_trusted_marketplace"
+            android:textSize="14sp"
+            android:textColor="@color/subheading_color"
+            />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvFull"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/full_name"
+            android:textSize="14sp"
+            android:textColor="@color/subheading_color"
+            />
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/edtFullName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:inputType="text"
+
+            android:padding="5dp"
+            android:paddingStart="10dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/dr_edittext"
+            android:hint="@string/enter_full_name"
+            android:textSize="14sp"
+            android:textColorHint="@color/heading_color"
+            />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvMobile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/mobile_number"
+            android:textSize="14sp"
+            android:textColor="@color/subheading_color"
+            />
+        <LinearLayout
+            android:id="@+id/llNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:padding="1dp"
+            android:gravity="center"
+            android:background="@drawable/dr_edittext">
+
+            <com.hbb20.CountryCodePicker
+                android:id="@+id/ccp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ccpDialog_keyboardAutoPopup="false"
+                app:ccp_arrowSize="16sp"
+                app:ccp_autoFormatNumber="true"
+                app:ccp_showArrow="true"
+                app:ccp_showFlag="true"
+                app:ccp_showFullName="false"
+                app:ccp_showNameCode="false"
+                app:ccp_showPhoneCode="true"
+                app:ccp_textSize="14sp" />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etPhoneNumber"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:inputType="phone"
+                android:textColorHint="@color/heading_color"
+
+                android:maxLength="11"
+                android:background="@android:color/transparent"
+                />
+
+
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/email_id_optional"
+            android:textSize="14sp"
+            android:textColor="@color/subheading_color"
+
+            />
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+
+            android:inputType="textEmailAddress"
+            android:padding="5dp"
+            android:paddingStart="10dp"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"
+            android:textColorHint="@color/heading_color"
+
+            android:background="@drawable/dr_edittext"
+            android:hint="@string/enter_email_id"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvLocation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/location"
+            android:textSize="14sp"
+            android:textColor="@color/subheading_color"
+            />
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/edtLocation"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:inputType="text"
+            android:padding="5dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="20dp"
+            android:textColorHint="@color/heading_color"
+android:clickable="false"
+            android:focusable="false"
+            android:layout_marginTop="5dp"
+            android:textSize="14sp"
+            android:background="@drawable/dr_edittext"
+            android:drawableEnd="@drawable/gps"
+            android:hint="@string/enter_your_location"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvTerms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:textColor="@color/subheading_color"
+            android:text="@string/by_proceeding_i_agree_to_the_terms_conditions_n_and_privacy_policy"
+            android:textAlignment="center"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSignUp"
+        android:layout_width="match_parent"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginBottom="70dp"
+        android:layout_height="wrap_content"
+        android:text="@string/sign_up"
+        android:layout_gravity="bottom"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:background="@drawable/dr_btn_login"
+        />
+
+
+</RelativeLayout>

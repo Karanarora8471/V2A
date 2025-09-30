@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <me.thanel.swipeactionview.SwipeActionView
+        android:id="@+id/swipe_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- First background view.
+           It will be located on left side of the view and will allow users to perform
+           right swipe gesture. -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_gravity="end"
+            android:background="@android:color/transparent">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivEditImg"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/edit_icon" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivDeleteImg"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:src="@drawable/delete_img" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:background="@drawable/dr_card_bg"
+            android:elevation="@dimen/_5sdp"
+            app:cardCornerRadius="@dimen/_10sdp"
+            android:backgroundTint="@color/white"
+            app:cardPreventCornerOverlap="false"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/_10sdp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/ivInventoryImage"
+                    android:layout_width="@dimen/_45sdp"
+                    android:layout_height="@dimen/_50sdp"
+                    android:background="@drawable/dr_marketplace_bg"
+                    android:paddingHorizontal="@dimen/_8sdp"
+                    android:paddingVertical="@dimen/_8sdp"
+                    android:src="@drawable/mobile_icon"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvInvDescriptions"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/inter_semibold"
+                    android:maxLines="2"
+                    android:paddingStart="@dimen/_7sdp"
+                    android:text="Galaxy A06 5G \n (6 GB Memory)"
+                    android:textColor="@color/heading_color"
+                    android:textSize="@dimen/_10ssp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/ivInventoryImage"
+                    app:layout_constraintBottom_toTopOf="@+id/tvInvContent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvInvContent"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:paddingStart="@dimen/_7sdp"
+                    android:text="Solid wood, may or may not be shaped to contours. Set height, 18 inches.Solid wood, may or may not be shaped to contours. Set height, 18 inches."
+                    android:fontFamily="@font/inter_regular"
+                    android:textColor="@color/subheading_color"
+                    android:textSize="@dimen/_7ssp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/tvInvDescriptions"
+                    app:layout_constraintBottom_toTopOf="@+id/tvInvPrices"
+                    app:layout_constraintTop_toBottomOf="@+id/tvInvDescriptions" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvInvPrices"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:paddingStart="@dimen/_7sdp"
+                    android:text="@string/text_Price"
+                    android:textColor="@color/heading_color"
+                    android:textSize="@dimen/_9ssp"
+                    app:layout_constraintStart_toStartOf="@+id/tvInvDescriptions"
+                    app:layout_constraintBottom_toTopOf="@+id/tvInvStatus"
+                    app:layout_constraintTop_toBottomOf="@+id/tvInvContent" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvInvStatus"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/_7sdp"
+                    android:text="Status: "
+                    android:fontFamily="@font/inter_regular"
+                    android:textSize="@dimen/_8ssp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="@+id/tvInvDescriptions"
+                    app:layout_constraintTop_toBottomOf="@+id/tvInvPrices"
+
+                    />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvStatusProgress"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/_1sdp"
+                    android:text="Bid In Progress"
+                    android:textColor="@color/green"
+                    android:fontFamily="@font/inter_regular"
+
+                    android:textSize="@dimen/_7ssp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@+id/tvInvStatus"
+                    app:layout_constraintTop_toBottomOf="@+id/tvInvPrices"                    />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvViewDetails"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:drawableEnd="@drawable/view_more_icon"
+                    android:includeFontPadding="false"
+                    android:paddingStart="@dimen/_5sdp"
+                    android:text="View Details"
+                    android:drawablePadding="@dimen/_2sdp"
+                    android:fontFamily="@font/inter_regular"
+                    android:textColor="@color/green"
+                    android:textSize="@dimen/_7ssp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/tvInvPrices"   />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </me.thanel.swipeactionview.SwipeActionView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

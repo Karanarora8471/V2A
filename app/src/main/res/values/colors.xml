@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="heading_color">#222222</color>
+    <color name="subheading_color">#9F9F9F</color>
+    <color name="default_button_color">#CEEEFF</color>
+    <color name="stroke_color">#E1E1E1</color>
+    <color name="status_bar_color">#0144E7</color>
+
+    <color name="button_color">#26B9FF</color>
+    <color name="blue">#003FE6</color>
+    <color name="darkBlue">#003CB3</color>
+    <color name="validator_bg">#ECF8FF</color>
+    <color name="marketplace_bg_color_bg">#F5F4F4</color>
+    <color name="button_color_bg">#F5F0F0</color>
+
+    <color name="seekbar_bg">#F6F5F5</color>
+
+    <color name="green">#02BD16</color>
+    <color name="seekbar_color">#02BD16</color>
+    <color name="seller_bg_color">#022F8C</color>
+    <color name="transaction_color">#DCFFE0</color>
+
+    <color name="light_blue">#003FE6</color>
+    <color name="item_bg_color">#F5F4F4</color>
+    <color name="date_color">#002872</color>
+    <color name="red_color">#FF0307</color>
+    <color name="black_color">#090909</color>
+    <color name="reject_button_color">#FFCACA</color>
+
+</resources>

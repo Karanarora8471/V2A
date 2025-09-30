@@ -1,0 +1,40 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.V2ADemo" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+<!--         <item name="colorPrimary">@color/green</item>-->
+        <item name="android:windowIsTranslucent">true</item>
+
+    </style>
+
+    <style name="Theme.V2ADemo" parent="Base.Theme.V2ADemo" >
+        <item name="android:windowIsTranslucent">true</item>
+
+    </style>
+<!--    <style name="AppTheme" parent="Theme.AppCompat.Light">-->
+<!--        <item name="colorPrimaryDark">@color/green</item>-->
+<!--    </style>-->
+
+
+    <style name="CustomRatingBar" parent="Widget.AppCompat.RatingBar">
+
+        <item name="android:minHeight">48dp</item>
+        <item name="android:maxHeight">48dp</item>
+        <item name="android:minWidth">28dp</item>
+        <item name="android:maxWidth">28dp</item>
+    </style>
+    <style name="fab_rounded">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+
+    </style>
+    <style name="CircleImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+
+
+
+
+</resources>

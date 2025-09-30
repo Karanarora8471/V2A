@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Shadow layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/stroke_color" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+
+    <!-- Foreground (main) layer with green stroke -->
+    <item android:left="0dp" android:top="0dp" android:right="0dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/white" />
+            <stroke android:color="@color/green" android:width="2dp" />
+            <corners android:radius="10dp" />
+        </shape>
+    </item>
+
+</layer-list>

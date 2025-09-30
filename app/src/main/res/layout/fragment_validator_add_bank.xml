@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent"
+    tools:context=".view.validatorFragment.ValidatorAddBankFragment">
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:padding="@dimen/_15sdp"
+
+            android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivBack"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:src="@drawable/arrow_left" />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvAddBankAccount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add Bank Account"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/inter_semibold"
+                android:textColor="@color/heading_color"
+                android:textSize="@dimen/_20ssp"
+                />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvUpload"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/inter_regular"
+
+                android:text="Add your Bank safely."
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/subheading_color"
+                />
+
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvSelectBeneficiary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/inter_regular"
+                android:text="Select Beneficiary's Bank Name"
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/heading_color"
+                />
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                >
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/edtBankCategory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/_10sdp"
+                    android:paddingEnd="@dimen/_40sdp"
+                    android:padding="@dimen/_11sdp"
+
+                    android:hint="Select Beneficiary's Bank Name "
+                    android:inputType="none"
+                    android:background="@drawable/dr_edittext_bg"
+                    android:textColorHint="@color/subheading_color"
+                    android:textSize="@dimen/_10ssp"
+                    android:textColor="@color/subheading_color" />
+
+                <ImageView
+                    android:id="@+id/imgDropdownIcon"
+                    android:layout_width="15dp"
+                    android:layout_height="15dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginEnd="@dimen/_10sdp"
+                    android:src="@drawable/dropdown_icon"
+                    android:rotation="0"
+                    android:contentDescription="Dropdown Icon" />
+            </RelativeLayout>
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvBeneficiaryName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/inter_regular"
+                android:text="Beneficiary's Name"
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/edtBeneficiaryName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:padding="@dimen/_11sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/dr_edittext"
+                android:hint="Enter Beneficiary's Name"
+                android:textColorHint="@color/subheading_color"
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvBeneficiaryAccount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/inter_regular"
+                android:text="Beneficiary's Account Number"
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/edtBeneficiaryAccount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:padding="@dimen/_11sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/dr_edittext"
+                android:hint="Enter Beneficiary's Account Number"
+                android:textColorHint="@color/subheading_color"
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvBeneficiaryConfirmAccount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/inter_regular"
+                android:text="Confirm Account Number"
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/edtBeneficiaryConfirmAccount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:padding="@dimen/_11sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/dr_edittext"
+                android:hint="Enter Confirm Account Number"
+                android:textColorHint="@color/subheading_color"
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvIfsc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:fontFamily="@font/inter_regular"
+                android:text="IFSC Code"
+                android:textSize="@dimen/_13ssp"
+                android:textColor="@color/heading_color"
+                />
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/edtEnterIfsc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:padding="@dimen/_11sdp"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:background="@drawable/dr_edittext"
+                android:hint="Enter IFSC Code"
+                android:textColorHint="@color/subheading_color"
+                android:textSize="@dimen/_10ssp"
+                android:textColor="@color/heading_color"
+                />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/submito"
+                android:layout_marginHorizontal="@dimen/_15sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_gravity="bottom"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:background="@drawable/dr_btn_login"
+                />
+
+
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+
+</RelativeLayout>

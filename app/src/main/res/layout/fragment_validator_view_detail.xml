@@ -1,0 +1,969 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".view.validatorFragment.ValidatorViewDetailFragment">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:paddingHorizontal="@dimen/_15sdp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/ivBack"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/arrow_left" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnChooseToValidate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/dr_btn_login"
+            android:fontFamily="@font/inter_semibold"
+            android:paddingHorizontal="@dimen/_10sdp"
+            android:paddingVertical="@dimen/_5sdp"
+            android:text="Choose to Validate"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:visibility="visible" />
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/_15sdp">
+
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/ivMainImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_180sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/dr_card_bg"
+                    android:elevation="@dimen/_10sdp"
+                    android:paddingVertical="@dimen/_20sdp"
+                    android:src="@drawable/laptop_img" />
+
+            </LinearLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDetail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_5sdp"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/_15sdp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:itemCount="4"
+                tools:listitem="@layout/resold_product_item" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/_15sdp">
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvDescription"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="Galaxy A06 5G  (6 GB Memory)"
+                    android:textColor="@color/heading_color"
+                    android:textSize="@dimen/_14ssp" />
+
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:id="@+id/tvPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="end"
+                    android:fontFamily="@font/inter_semibold"
+                    android:text="@string/text_Price"
+                    android:textColor="@color/heading_color"
+                    android:textSize="@dimen/_14ssp"
+
+                    />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="5dp"
+                    android:layerType="software"
+
+                    android:src="@drawable/dotted" />
+                <!--            ProductDetail-->
+                <LinearLayout
+                    android:id="@+id/layoutProductDetail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/dr_marketplace_bg"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+
+                    >
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tvProductDetails"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:background="@drawable/dr_marketplace_bg"
+                        android:drawableEnd="@drawable/view_detail_icon"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/_7sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:text="Product Details"
+                        android:textColor="@color/heading_color"
+                        android:textSize="@dimen/_11ssp" />
+
+                    <LinearLayout
+                        android:id="@+id/layoutViewMoreDetail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="@dimen/_7sdp"
+                        android:visibility="visible">
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/tvProductDescription"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:layout_marginBottom="@dimen/_20sdp"
+                            android:text="Solid wood, may or may not be shaped to contours. Set height, 18 inches. Crafted from premium quality Walnut Wood, and wrapped in premium"
+                            android:textColor="@color/heading_color"
+                            android:textSize="@dimen/_11ssp" />
+                    </LinearLayout>
+                </LinearLayout>
+                <!--            Verification Site-->
+                <LinearLayout
+                    android:id="@+id/layoutVerificationSite"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/dr_marketplace_bg"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+
+                    >
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tvVerificationSite"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:background="@drawable/dr_marketplace_bg"
+                        android:drawableEnd="@drawable/view_detail_icon"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/_7sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:text="Verification Site"
+                        android:textColor="@color/heading_color"
+                        android:textSize="@dimen/_11ssp" />
+
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@+id/layoutViewMoreVerificationDetail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="@dimen/_7sdp"
+                        android:visibility="visible">
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/ivDistanceLocation"
+                            android:layout_width="@dimen/_25sdp"
+                            android:layout_height="@dimen/_25sdp"
+                            android:src="@drawable/distance_location"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/tvDistance"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_10ssp"
+                            android:text="Distance"
+                            app:layout_constraintStart_toEndOf="@+id/ivDistanceLocation"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/tvDistanceRange"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="@dimen/_10ssp"
+                            android:fontFamily="@font/inter_semibold"
+                            android:text="@string/text_km"
+                            android:textColor="@color/heading_color"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintStart_toEndOf="@+id/ivDistanceLocation"
+                            app:layout_constraintTop_toBottomOf="@+id/tvDistance"
+
+                            />
+
+
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+                <!--            AboutSeller-->
+                <LinearLayout
+                    android:id="@+id/layoutAboutSeller"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/dr_marketplace_bg"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+
+                    >
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tvAboutSeller"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:background="@drawable/dr_marketplace_bg"
+                        android:drawableEnd="@drawable/view_detail_icon"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/_7sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:text="About Seller"
+                        android:textColor="@color/heading_color"
+                        android:textSize="@dimen/_11ssp" />
+
+                    <LinearLayout
+                        android:id="@+id/layoutViewMoreAboutSeller"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="@dimen/_7sdp"
+                        android:visibility="visible">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/ivSellerProfilePicture"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/profile_image"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerNameText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Name"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerProfilePicture"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerName"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Hamilton William"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerProfilePicture"
+                                app:layout_constraintTop_toBottomOf="@+id/tvSellerNameText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ivSellerPhoneNumber"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/seller_phone"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerMobileNumberText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Mobile Number"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerPhoneNumber"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerNumber"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="+91 - 9875865422"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerPhoneNumber"
+                                app:layout_constraintTop_toBottomOf="@+id/tvSellerMobileNumberText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ivSellerEmail"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/seller_email"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerEmailText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Email ID"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerEmail"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerEmail"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="hamilton2@gmail.com"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerEmail"
+                                app:layout_constraintTop_toBottomOf="@+id/tvSellerEmailText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ivSellerLocationIcon"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/seller_location"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerLocationText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Location"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivSellerLocationIcon"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvSellerLLocation"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Jp Nagar - 78 Opp Sindhoor Conventional  Hall, Bengaluru, 168875"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                android:maxLines="3"
+                                android:ellipsize="end"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="@+id/tvSellerLocationText"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toBottomOf="@+id/tvSellerLocationText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                    </LinearLayout>
+                </LinearLayout>
+                <!--            Price Validation-->
+                <LinearLayout
+                    android:id="@+id/layoutPriceValidation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <androidx.appcompat.widget.AppCompatTextView
+                        android:id="@+id/tvPriceValidation"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10sdp"
+                        android:fontFamily="@font/inter_medium"
+                        android:text="Price Validation"
+                        android:textColor="@color/heading_color"
+                        android:textSize="@dimen/_13ssp" />
+
+
+
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:orientation="horizontal"
+                            android:padding="@dimen/_3sdp"
+                            android:weightSum="3">
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnFairlyPriced"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="1"
+                                android:background="@drawable/dr_btn_login"
+                                android:text="Fairly Priced"
+                                android:textAllCaps="false"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_11ssp" />
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnOverPriced"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="@dimen/_11sdp"
+                                android:layout_weight="1"
+                                android:background="@drawable/dr_btn_bg_color"
+                                android:text="Over Priced"
+                                android:textAllCaps="false"
+
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_11ssp" />
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnUnderPriced"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="@dimen/_11sdp"
+
+                                android:layout_weight="1"
+                                android:background="@drawable/dr_btn_bg_color"
+                                android:text="Under Priced"
+                                android:textAllCaps="false"
+
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_11ssp" />
+                        </LinearLayout>
+
+                        <androidx.appcompat.widget.AppCompatEditText
+                            android:id="@+id/etComments"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/_70sdp"
+                            android:layout_marginTop="@dimen/_10sdp"
+                            android:gravity="top"
+                            android:background="@drawable/dr_stroke"
+                            android:padding="@dimen/_8sdp"
+                            android:hint="This product has been reviewed and verified as \n per seller information."
+                            android:textColorHint="@color/heading_color"
+                            android:textSize="@dimen/_11ssp"
+
+                            />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/tvImages"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="Images"
+                            android:textColor="@color/heading_color"
+                            android:textSize="@dimen/_13ssp" />
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.recyclerview.widget.RecyclerView
+                                android:id="@+id/rvProductImages"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent"
+                                tools:itemCount="4"
+                                tools:listitem="@layout/product_item" />
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/btnAddImages"
+                                android:layout_width="@dimen/_55sdp"
+                                android:layout_height="@dimen/_65sdp"
+                                android:layout_marginStart="@dimen/_5sdp"
+                                android:background="@drawable/dr_product_item_bg"
+                                android:paddingHorizontal="@dimen/_10sdp"
+                                android:paddingVertical="@dimen/_8sdp"
+                                android:src="@drawable/add_images_icon"
+                                app:layout_constraintBottom_toBottomOf="@id/rvProductImages"
+                                app:layout_constraintStart_toEndOf="@+id/rvProductImages"
+                                app:layout_constraintTop_toTopOf="@id/rvProductImages" />
+
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                </LinearLayout>
+                <!--            About Validator-->
+                <LinearLayout
+                    android:id="@+id/layoutAboutValidator"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/dr_marketplace_bg"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tvAboutValidator"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:background="@drawable/dr_marketplace_bg"
+                        android:drawableEnd="@drawable/ic_upward_arrow"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/_7sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:text="About Validator"
+                        android:textColor="@color/heading_color"
+                        android:textSize="@dimen/_11ssp" />
+
+                    <LinearLayout
+                        android:id="@+id/layoutViewMoreAboutValidator"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="@dimen/_7sdp"
+                        android:visibility="visible">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+
+                            >
+
+                            <de.hdodenhof.circleimageview.CircleImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+                                android:id="@+id/ivValidatorImage"
+                                android:layout_width="@dimen/_45sdp"
+                                android:layout_height="@dimen/_45sdp"
+                                android:padding="@dimen/_5sdp"
+                                android:src="@drawable/profile_img"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvValidatorName"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Amanda"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_11ssp"
+                                app:layout_constraintBottom_toTopOf="@+id/ValidatorRating"
+                                app:layout_constraintStart_toEndOf="@+id/ivValidatorImage"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <RatingBar
+                                android:id="@+id/ValidatorRating"
+                                style="?android:attr/ratingBarStyleSmall"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:isIndicator="false"
+                                android:numStars="5"
+                                android:progressTint="#FFCC01"
+                                android:rating="4"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="@+id/tvValidatorName"
+                                app:layout_constraintTop_toBottomOf="@+id/tvValidatorName" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvValidatorDate"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingEnd="@dimen/_10sdp"
+                                android:text="03-03-25 at 11:01AM"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintEnd_toEndOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_3sdp"
+                            android:orientation="horizontal"
+                            android:padding="@dimen/_3sdp"
+                            android:weightSum="3">
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnValidatorFairlyPriced"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_weight="1"
+                                android:background="@drawable/dr_btn_login"
+                                android:text="Fairly Priced"
+                                android:textAllCaps="false"
+                                android:textColor="@color/white"
+                                android:textSize="@dimen/_11ssp" />
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnValidatorOverPriced"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="@dimen/_11sdp"
+                                android:layout_weight="1"
+
+                                android:background="@drawable/dr_btn_bg_color"
+                                android:text="Over Priced"
+                                android:textAllCaps="false"
+
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_11ssp" />
+
+                            <androidx.appcompat.widget.AppCompatButton
+                                android:id="@+id/btnValidatorUnderPriced"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginStart="@dimen/_11sdp"
+
+                                android:layout_weight="1"
+                                android:background="@drawable/dr_btn_bg_color"
+                                android:text="Under Priced"
+                                android:textAllCaps="false"
+
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_11ssp" />
+                        </LinearLayout>
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_10sdp"
+
+                            android:text="This product has been reviewed and verified as \n per seller information."
+                            android:textColor="@color/subheading_color"
+                            android:textSize="@dimen/_11ssp"
+
+                            />
+
+                        <androidx.appcompat.widget.AppCompatTextView
+                            android:id="@+id/tvValidatorImages"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="Images"
+                            android:textColor="@color/heading_color"
+                            android:textSize="@dimen/_13ssp" />
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/rvValidator"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp"
+                            android:layout_marginBottom="@dimen/_10sdp"
+                            android:orientation="horizontal"
+                            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                            tools:listitem="@layout/resold_product_item" />
+
+
+                    </LinearLayout>
+
+                </LinearLayout>
+                <!--            AboutBuyer-->
+                <LinearLayout
+                    android:id="@+id/layoutAboutBuyer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:orientation="vertical"
+                    android:visibility="gone"
+
+                    >
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/tvAboutBuyer"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_30sdp"
+                        android:drawableEnd="@drawable/view_detail_icon"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center_vertical"
+                        android:padding="@dimen/_7sdp"
+                        android:paddingEnd="@dimen/_10sdp"
+                        android:text="About Buyer"
+                        android:textColor="@color/heading_color"
+                        android:textSize="@dimen/_11ssp" />
+
+                    <LinearLayout
+                        android:id="@+id/layoutViewMoreAboutBuyer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingHorizontal="@dimen/_7sdp"
+                        android:visibility="visible">
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <de.hdodenhof.circleimageview.CircleImageView
+                                android:id="@+id/ivBuyerPicture"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/profile_image"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerNameText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Distance"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerPicture"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerName"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Hamilton William"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerPicture"
+                                app:layout_constraintTop_toBottomOf="@+id/tvBuyerNameText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ivBuyerPhone"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/seller_phone"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerNumberText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Mobile Number"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerPhone"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerNumber"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="+91 - 9875865422"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerPhone"
+                                app:layout_constraintTop_toBottomOf="@+id/tvBuyerNumberText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ivBuyerEmail"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/seller_email"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerEmailText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Email ID"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerEmail"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerEmail"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="hamilton2@gmail.com"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerEmail"
+                                app:layout_constraintTop_toBottomOf="@+id/tvBuyerEmailText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+                        <androidx.constraintlayout.widget.ConstraintLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/_5sdp">
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/ivBuyerLocation"
+                                android:layout_width="@dimen/_25sdp"
+                                android:layout_height="@dimen/_25sdp"
+                                android:src="@drawable/seller_location"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toStartOf="parent"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerLocationText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Location"
+                                android:textColor="@color/subheading_color"
+                                android:textSize="@dimen/_10ssp"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerLocation"
+                                app:layout_constraintTop_toTopOf="parent" />
+
+                            <androidx.appcompat.widget.AppCompatTextView
+                                android:id="@+id/tvBuyerLocation"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="@dimen/_10ssp"
+                                android:fontFamily="@font/inter_regular"
+                                android:text="Jp Nagar - 78 Opp Sindhoor Conventional \n Hall, Bengaluru, 168875"
+                                android:textColor="@color/heading_color"
+                                android:textSize="@dimen/_13ssp"
+                                app:layout_constraintBottom_toBottomOf="parent"
+                                app:layout_constraintStart_toEndOf="@+id/ivBuyerLocation"
+                                app:layout_constraintTop_toBottomOf="@+id/tvBuyerLocationText"
+
+                                />
+                        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnSubmit"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:background="@drawable/dr_btn_login"
+                    android:text="@string/submito"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:visibility="gone" />
+
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnCancelValidation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@drawable/dr_btn_bg_delete"
+                    android:fontFamily="@font/inter_semibold"
+                    android:text="Cancel Validation"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

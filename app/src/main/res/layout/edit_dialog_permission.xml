@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_width="@dimen/_260sdp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@android:color/transparent"
+
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="@dimen/_260sdp"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="@dimen/_15sdp"
+        android:background="@color/white"
+        android:backgroundTint="@color/white"
+        app:shapeAppearanceOverlay="@style/ThemeOverlay.MaterialComponents.MaterialAlertDialog"
+        >
+
+
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="@dimen/_15sdp"
+        android:orientation="vertical">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/dialog_cross"
+            android:layout_width="@dimen/_15sdp"
+            android:layout_height="@dimen/_15sdp"
+
+
+            android:src="@drawable/cross"
+            android:layout_gravity="end"
+            />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOpenCamera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_10sdp"
+            android:text="Open Camera"
+
+            android:background="@drawable/dr_btn_bg"
+
+            android:textAllCaps="false"
+            android:layout_gravity="center"
+            android:textColor="@color/button_color"
+            />
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnOpenGallery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/_10sdp"
+            android:textAllCaps="false"
+            android:background="@drawable/dr_btn_bg"
+            android:text="Open Gallery"
+            android:layout_gravity="center"
+            android:textColor="@color/button_color"
+            />
+    </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

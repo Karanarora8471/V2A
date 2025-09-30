@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".view.validatorFragment.ValidatorWorkspaceFragment">
+    <LinearLayout
+        android:id="@+id/llHelpLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        android:padding="@dimen/_15sdp">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/ivBack"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:src="@drawable/arrow_left" />
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_15sdp">
+            <androidx.appcompat.widget.AppCompatTextView
+                android:id="@+id/tvTermsCondition"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_semibold"
+                android:text="Validator Workspace"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentStart="true"
+                android:textColor="@color/heading_color"
+                android:textSize="@dimen/_20sdp" />
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/ivFilterIcon"
+                android:layout_width="@dimen/_35sdp"
+                android:layout_height="@dimen/_35sdp"
+                android:visibility="visible"
+                android:src="@drawable/filtericon"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true"
+
+                />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvStayUpdated"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:text="Stay Updated on Your Orders"
+            android:textColor="@color/subheading_color"
+            android:textSize="@dimen/_10ssp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/_14sdp"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/_13sdp"
+            android:weightSum="2"
+            android:orientation="horizontal"
+            android:padding="@dimen/_2sdp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnOngoing"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:background="@drawable/dr_btn_login"
+                android:text="Ongoing"
+                android:elevation="0dp"
+                android:stateListAnimator="@null"
+                android:textAllCaps="false"
+                android:fontFamily="@font/inter_semibold"
+                android:layout_weight="1"
+                android:textColor="@color/white" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPast"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_15sdp"
+                android:background="@drawable/dr_normal"
+                android:fontFamily="@font/inter_semibold"
+                android:text="Past"
+                android:elevation="0dp"
+                android:stateListAnimator="@null"
+                android:layout_weight="1"
+                android:textAllCaps="false"
+                android:textColor="@color/subheading_color"
+
+                />
+
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvValidatorWorkspace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_validator_past_workspace"
+            />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

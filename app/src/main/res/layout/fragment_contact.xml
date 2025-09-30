@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="@dimen/_18sdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".fragment.ContactFragment">
+
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/ivBack"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="@dimen/_20sdp"
+        android:src="@drawable/arrow_left" />
+
+    <androidx.appcompat.widget.AppCompatTextView
+        android:id="@+id/tvYou"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="My Contacts"
+        android:textColor="@color/heading_color"
+        android:layout_marginTop="60dp"
+        android:fontFamily="@font/inter_semibold"
+        android:textSize="24sp"/>
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/tvTrusted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_below="@id/tvYou"
+            android:text="Trusted Validators in Your Network"
+            android:textSize="14sp"
+            android:textColor="@color/subheading_color"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvContact"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_above="@id/btnSubmit"
+            tools:itemCount="6"
+            android:layout_below="@id/tvTrusted"
+            android:layout_marginTop="10dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/contact_item"
+            android:orientation="vertical"
+            />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/submit"
+        android:textColor="@color/button_color"
+        android:gravity="center"
+        android:enabled="false"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="50dp"
+        android:background="@drawable/button_background_selector"
+        android:textAllCaps="false"
+        />
+
+</RelativeLayout>
